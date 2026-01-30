@@ -1,17 +1,17 @@
-import * as anchor from "@project-serum/anchor";
+import * as trezoaanchor from "@trezoa-serum/trezoaanchor";
 import {
   AccountInfo as TokenAccount,
   Token as MintClient,
   Token,
   TOKEN_PROGRAM_ID,
-} from "@solana/spl-token";
-import { PublicKey } from "@solana/web3.js";
+} from "@trezoa/tpl-token";
+import { PublicKey } from "@trezoa/web3.js";
 import * as assert from "assert";
 import BN from "bn.js";
 
 describe("assert-balances", () => {
-  anchor.setProvider(anchor.Provider.env());
-  const program = anchor.workspace.AssertBalances;
+  trezoaanchor.setProvider(trezoaanchor.Provider.env());
+  const program = trezoaanchor.workspace.AssertBalances;
   let mints: Array<MintAccounts>;
   let ctx;
 
@@ -85,7 +85,7 @@ describe("assert-balances", () => {
     );
   });
 
-  it("Fails to assert sol balance", async () => {
+  it("Fails to assert trz balance", async () => {
     const solBalance = new BN("499999999982490599");
     const tokenBalances = mints.map((mint) => mint.tokenAccount.amount);
 

@@ -15,5 +15,5 @@ cpi = ["no-entrypoint"]
 default = []
 
 [dependencies]
-anchor-lang = "0.17.0"
-anchor-spl = "0.17.0"
+trezoaanchor-lang = "0.17.0"
+trezoaanchor-tpl = "0.17.0"

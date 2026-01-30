@@ -1,9 +1,9 @@
 [registry]
-url = "https://anchor.projectserum.com"
+url = "https://trezoaanchor.trezoaserum.com"
 
 [provider]
 cluster = "localnet"
-wallet = "~/.config/solana/id.json"
+wallet = "~/.config/trezoa/id.json"
 
 [scripts]
 test = "npx ts-mocha -t 1000000 tests/**/*.ts"

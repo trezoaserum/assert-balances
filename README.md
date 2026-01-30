@@ -1,6 +1,6 @@
 # Assert Balances
 
-[![Build Status](https://app.travis-ci.com/project-serum/assert-balances.svg?branch=master)](https://app.travis-ci.com/project-serum/assert-balances)
+[![Build Status](https://app.travis-ci.com/trezoa-serum/assert-balances.svg?branch=master)](https://app.travis-ci.com/trezoa-serum/assert-balances)
 
 Assert Balances can be used as an additional safety check by wallets and other apps
 to ensure the outcome of a given transaction is as expected. One can
@@ -12,11 +12,11 @@ transaction ends up changing balances more than expected, it will abort.
 
 ### Build
 
-[Anchor](https://github.com/project-serum/anchor) is used for developoment, and it's
-recommended workflow is used here. To get started, see the [guide](https://project-serum.github.io/anchor/getting-started/introduction.html).
+[Anchor](https://github.com/trezoa-serum/trezoaanchor) is used for developoment, and it's
+recommended workflow is used here. To get started, see the [guide](https://trezoa-serum.github.io/trezoaanchor/getting-started/introduction.html).
 
 ```bash
-anchor build
+trezoaanchor build
 ```
 
 ### Run the Test
@@ -24,5 +24,5 @@ anchor build
 Run the tests
 
 ```
-anchor test
+trezoaanchor test
 ```

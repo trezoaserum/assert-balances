@@ -29,7 +29,7 @@ pub mod assert_balances {
             return Err(ErrorCode::InvalidBalanceLen.into());
         }
 
-        // Assert SOL balance.
+        // Assert TRZ balance.
         if **ctx.accounts.user.lamports.borrow() < expected_sol_balance {
             return Err(ErrorCode::InvalidSolBalance.into());
         }
@@ -44,7 +44,7 @@ pub mod assert_balances {
             // Deserialize the token account.
             let token = Account::<TokenAccount>::try_accounts(ctx.program_id, &mut accs, &[])?;
 
-            // Is it owned by the SPL token program.
+            // Is it owned by the TPL token program.
             if token.to_account_info().owner != &token::ID {
                 return Err(ErrorCode::InvalidOwner.into());
             }
@@ -71,13 +71,13 @@ pub struct AssertBalances<'info> {
 
 #[error]
 pub enum ErrorCode {
-    #[msg("Owner doesn't match the SPL token program")]
+    #[msg("Owner doesn't match the TPL token program")]
     InvalidOwner,
     #[msg("Authority doesn't match the user")]
     InvalidAuthority,
     #[msg("Accounts length must match the given instruction balance length.")]
     InvalidBalanceLen,
-    #[msg("Unexpected SOL balance")]
+    #[msg("Unexpected TRZ balance")]
     InvalidSolBalance,
     #[msg("Unexpected token balance")]
     InvalidTokenBalance,
